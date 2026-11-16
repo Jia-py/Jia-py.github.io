@@ -37,7 +37,8 @@ Before that, I graduated from Zhejiang University (ZJU) with a bachelor's degree
 
 <div class="scrollable">
   <ul>
-    <li><strong>2026.11</strong>: GloRank won the <b>🥇Best Student Full Research Paper Award</b> at <b>CIKM'26</b>.</li>
+    <li><strong>2026.11</strong>: GloRank won the <span class="text-red">🥇Best Student Full Research Paper Award</span> at <b>CIKM'26</b>.</li>
+    <li><strong>2026.11</strong>: I'm honored to have been selected as a <span class="text-red">2026 IEEE BigData Rising Star</span>.</li>
     <li><strong>2026.11</strong>: Our survey on generative recommendation is accepted to <b>TKDE</b>, congrats to Xiaopeng!</li>
     <li><strong>2026.10</strong>: I will serve as the AC in <b>WWW'27</b>.</li>
     <li><strong>2026.10</strong>: I successfully defended my PhD thesis!</li>
@@ -321,6 +322,7 @@ Xiangyu Zhao, Yichao Wang, Bo Chen, **<ins>Pengyue Jia</ins>**, Yuhao Wang, Jing
 # Honors and Awards
 
 - *2026.11* <span class="text-red">🥇Best Student Full Research Paper</span>, Granted by CIKM
+- *2026.11* <span class="text-red">2026 IEEE BigData Rising Star</span>, Granted by IEEE BigData
 - *2026.09* Outstanding Academic Performance Award (OAPA), Granted by CityUHK
 - *2026.09* **Research Tuition Scholarship**, Granted by CityUHK
 - *2026.07* **Goertek Scholarships**, Awarded $5000 HKD, 11 students university-wide, with just 1 recipient from the Department of Data Science, Granted by Goertek Inc.
