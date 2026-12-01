@@ -37,6 +37,7 @@ Before that, I graduated from Zhejiang University (ZJU) with a bachelor's degree
 
 <div class="scrollable">
   <ul>
+    <li><strong>2026.12</strong>: One paper is accepted to <b>AAAI'27</b>, congrats to Jiancheng!</li>
     <li><strong>2026.11</strong>: GloRank won the <span class="text-red">🥇Best Student Full Research Paper Award</span> at <b>CIKM'26</b>.</li>
     <li><strong>2026.11</strong>: I'm honored to have been selected as a <span class="text-red">2026 IEEE BigData Rising Star</span>.</li>
     <li><strong>2026.11</strong>: Our survey on generative recommendation is accepted to <b>TKDE</b>, congrats to Xiaopeng!</li>
@@ -201,6 +202,7 @@ Before that, I graduated from Zhejiang University (ZJU) with a bachelor's degree
 <div class="scrollable-work">
   <ul>
     <!-- <li><strong>21.</strong> , <b>ACL'26</b>.</li> -->
+    <li><strong>31.</strong> LayerExit: Adaptive Intermediate-Layer Exiting for Context Compression, Jiancheng Dong, <b><u>Pengyue Jia</u></b>, Yingyi Zhang, Haotian Nan, Chao Zhang, Jingyu Peng, Tianbo Huang, Lihua Zhang, Xiaopeng Li, Wanyu Wang, Xiangyu Zhao, <b>AAAI'27</b>.</li>
     <li><strong>30.</strong> A Survey of Generative Recommendation from a Tri-Decoupled Perspective: Tokenization, Architecture, and Optimization, Xiaopeng Li, Bo Chen, Junda She, Shiteng Cao, You Wang, Qinlin Jia, Haiying He, Zheli Zhou, Zhao Liu, Ji Liu, Zhiyang Zhang, Yu Zhou, Guoping Tang, Yiqing Yang, Chengcheng Guo, Si Dong, Kuo Cai, <b><u>Pengyue Jia</u></b>, Maolin Wang, Wanyu Wang, Shiyao Wang, Xinchen Luo, Qigen Hu, Qiang Luo, Xiao Lv, Chaoyi Ma, Ruiming Tang, Kun Gai, Guorui Zhou, Xiangyu Zhao, <b>TKDE'26</b>.</li>
     <li><strong>29.</strong> TrajEvolve: Trajectory Evolution for Reinforcement Learning with Hindsight Credit Assignment, Yi Wen, Hao Chen, Wanyu Wang, Maolin Wang, <b><u>Pengyue Jia</u></b>, Derong Xu, Hui-Ze Tan, Yingyi Zhang, Wenlin Zhang, weihongluo, Xiku Du, Xiangyu Zhao, <b>NeurIPS'26</b>.</li>
     <li><strong>28.</strong> Memory Type Varies: Empowering LLM Agents for Long-Term Memory with Diverse Strategies, Yi Wen, Derong Xu, <b><u>Pengyue Jia</u></b>, Yichao Wang, Yingyi Zhang, Maolin Wang, Junyi Li, Wenlin Zhang, Xiaopeng Li, Yong Liu, Xiangyu Zhao, <b>NeurIPS'26</b>.</li>
@@ -375,7 +377,7 @@ Xiangyu Zhao, Yichao Wang, Bo Chen, **<ins>Pengyue Jia</ins>**, Yuhao Wang, Jing
 * 2024: KDD, ACM TKDD, CIKM
 * 2025: KDD, WWW, ARR, NeurIPS, ACM TKDD
 * 2026: AAAI, ICLR, CVPR, ICML (Silver Reviewer Award), ARR, SIGIR, ACM TKDD, CIKM, TOIS
-* 2027: AAAI (SPC), ICLR, WWW (AC)
+* 2027: AAAI (SPC), ICLR, WWW (AC), ICML
 
 ## Volunteer
 
