@@ -37,7 +37,7 @@ Before that, I graduated from Zhejiang University (ZJU) with a bachelor's degree
 
 <div class="scrollable">
   <ul>
-    <li><strong>2026.12</strong>: Our paper ReMind is accepted to <b>ICLR'27</b>!</li>
+    <li><strong>2026.12</strong>: Our paper ReMind and MUSE-Bench are accepted to <b>ICLR'27</b>!</li>
     <li><strong>2026.12</strong>: One paper is accepted to <b>AAAI'27</b>, congrats to Jiancheng!</li>
     <li><strong>2026.11</strong>: GloRank won the <span class="text-red">🥇Best Student Full Research Paper Award</span> at <b>CIKM'26</b>.</li>
     <li><strong>2026.11</strong>: I'm honored to have been selected as a <span class="text-red">2026 IEEE BigData Rising Star</span>.</li>
