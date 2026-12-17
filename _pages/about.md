@@ -37,6 +37,7 @@ Before that, I graduated from Zhejiang University (ZJU) with a bachelor's degree
 
 <div class="scrollable">
   <ul>
+    <li><strong>2026.12</strong>: Our paper ReMind is accepted to <b>ICLR'27</b>!</li>
     <li><strong>2026.12</strong>: One paper is accepted to <b>AAAI'27</b>, congrats to Jiancheng!</li>
     <li><strong>2026.11</strong>: GloRank won the <span class="text-red">🥇Best Student Full Research Paper Award</span> at <b>CIKM'26</b>.</li>
     <li><strong>2026.11</strong>: I'm honored to have been selected as a <span class="text-red">2026 IEEE BigData Rising Star</span>.</li>
@@ -102,7 +103,7 @@ Before that, I graduated from Zhejiang University (ZJU) with a bachelor's degree
 
 * <span style="font-weight:bold; font-size:16px; color:#205072;">Recall Begets Recall: Recurrent Memory Ranking for Personalized LLMs</span>\
   **<ins>Pengyue Jia</ins>**†, Shida Yan†, Shunyu Liu, Yingyi Zhang, Leszek Rutkowski, Chenyang Lyu, Dacheng Tao\
-  **arxiv** \| [**Paper**](https://arxiv.org/abs/2610.16137v1)
+  <span class="badge-inline">ICLR'27</span> \| [**Paper**](https://arxiv.org/abs/2610.16137v1)
 
 * <span style="font-weight:bold; font-size:16px; color:#205072;">Worldwide Image Geolocalization in the Foundation Model Era: A Survey</span>\
   **<ins>Pengyue Jia</ins>**, Song Gao, Sharon Li, Xiangyu Zhao\
@@ -202,6 +203,7 @@ Before that, I graduated from Zhejiang University (ZJU) with a bachelor's degree
 <div class="scrollable-work">
   <ul>
     <!-- <li><strong>21.</strong> , <b>ACL'26</b>.</li> -->
+    <li><strong>32.</strong> Beyond Memorization: Benchmarking Memory Utilization in Conversational LLM Agents, Yi Wen, Guorui Li, Derong Xu, Hao Chen, Maolin Wang, <b><u>Pengyue Jia</u></b>, Dugang Liu, Shaohui Wu, weihongluo, Xiku Du, Xiaopeng Li, Zichuan Fu, Yu Yang, Lijia Wang, Wanyu Wang, Xiangyu Zhao, <b>ICLR'27</b>.</li>
     <li><strong>31.</strong> LayerExit: Adaptive Intermediate-Layer Exiting for Context Compression, Jiancheng Dong, <b><u>Pengyue Jia</u></b>, Yingyi Zhang, Haotian Nan, Chao Zhang, Jingyu Peng, Tianbo Huang, Lihua Zhang, Xiaopeng Li, Wanyu Wang, Xiangyu Zhao, <b>AAAI'27</b>.</li>
     <li><strong>30.</strong> A Survey of Generative Recommendation from a Tri-Decoupled Perspective: Tokenization, Architecture, and Optimization, Xiaopeng Li, Bo Chen, Junda She, Shiteng Cao, You Wang, Qinlin Jia, Haiying He, Zheli Zhou, Zhao Liu, Ji Liu, Zhiyang Zhang, Yu Zhou, Guoping Tang, Yiqing Yang, Chengcheng Guo, Si Dong, Kuo Cai, <b><u>Pengyue Jia</u></b>, Maolin Wang, Wanyu Wang, Shiyao Wang, Xinchen Luo, Qigen Hu, Qiang Luo, Xiao Lv, Chaoyi Ma, Ruiming Tang, Kun Gai, Guorui Zhou, Xiangyu Zhao, <b>TKDE'26</b>.</li>
     <li><strong>29.</strong> TrajEvolve: Trajectory Evolution for Reinforcement Learning with Hindsight Credit Assignment, Yi Wen, Hao Chen, Wanyu Wang, Maolin Wang, <b><u>Pengyue Jia</u></b>, Derong Xu, Hui-Ze Tan, Yingyi Zhang, Wenlin Zhang, weihongluo, Xiku Du, Xiangyu Zhao, <b>NeurIPS'26</b>.</li>
