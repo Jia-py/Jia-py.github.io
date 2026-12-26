@@ -37,7 +37,7 @@ Before that, I graduated from Zhejiang University (ZJU) with a bachelor's degree
 
 <div class="scrollable">
   <ul>
-    <li><strong>2026.12</strong>: Qoder Decision 1 achieved 🥇first place on JevBench! [<a href="https://mp.weixin.qq.com/s/r1WTj8w3usMFVzgEKu8kdA" target="_blank" rel="noopener">WeChat Post</a>]</li>
+    <li><strong>2026.12</strong>: Qoder Decision 1 achieved 🥇first place on JevBench! Post: [<a href="https://mp.weixin.qq.com/s/r1WTj8w3usMFVzgEKu8kdA" target="_blank" rel="noopener">CN</a>] / [<a href="https://www.alibabacloud.com/blog/qoders-in-house-decision-model-tops-the-jevbench-composite-leaderboard_603934" target="_blank" rel="noopener">EN</a>]</li>
     <li><strong>2026.12</strong>: Our paper ReMind and MUSE-Bench are accepted to <b>ICLR'27</b>!</li>
     <li><strong>2026.12</strong>: One paper is accepted to <b>AAAI'27</b>, congrats to Jiancheng!</li>
     <li><strong>2026.11</strong>: GloRank won the <span class="text-red">🥇Best Student Full Research Paper Award</span> at <b>CIKM'26</b>.</li>
@@ -360,7 +360,7 @@ Xiangyu Zhao, Yichao Wang, Bo Chen, **<ins>Pengyue Jia</ins>**, Yuhao Wang, Jing
 # Internships & Exchange
 
 - *2026.08 - now*, Research Intern, Alibaba Tongyi Lab, Hangzhou, China
-  - Qoder Decision 1 (Core Contributor) \| [**WeChat Post**](https://mp.weixin.qq.com/s/r1WTj8w3usMFVzgEKu8kdA)
+  - Qoder Decision 1 (Core Contributor) \| [**Chinese Post**](https://mp.weixin.qq.com/s/r1WTj8w3usMFVzgEKu8kdA) \| [**English Post**](https://www.alibabacloud.com/blog/qoders-in-house-decision-model-tops-the-jevbench-composite-leaderboard_603934)
 - *2025.10 - 2026.08*, Research Intern, Kuaishou Technology, Beijing, China
 - *2023.06 - 2025.07*, Research Intern, Baidu Search Science Team, Beijing, China
 <!-- - *2023.02 - now*, Research Student, Huawei Noah's Ark Lab -->
